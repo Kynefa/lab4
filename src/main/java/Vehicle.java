@@ -13,7 +13,7 @@ public abstract class Vehicle<T extends Human> {
     }
 
     public int getOccupiedSeats() {
-        return passengers.size();  // КІЛЬКІСТЬ ПАСАЖИРІВ !!!
+        return passengers.size();  // кількість пасажирів
     }
 
     public void addPassenger(T p) {
